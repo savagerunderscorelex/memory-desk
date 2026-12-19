@@ -1,3 +1,9 @@
+@font-face {
+    font-family: "Matcha Salt";
+    src: url("fonts/Matcha\ Salt.otf");
+}
+
+
 body {
     margin: 0;
     background: #fad3e4;
@@ -6,6 +12,26 @@ body {
     min-height: 100vh;
     align-items: center;
     overflow: hidden;
+}
+
+h2, p, ol {
+    font-family: "Matcha Salt";
+    
+    -webkit-text-stroke: 0.5px black;
+    
+}
+
+h2 {
+    font-size: 1.7em;
+}
+
+p {
+    font-size: 1.1em;
+}
+
+img {
+    width: 60%;
+    height: 70%;
 }
 
 .desk {
@@ -19,8 +45,8 @@ body {
     z-index: 1;
     box-shadow: 0 0 20px 8px black;
     
+    
 }
-
 
 .stage {
     position: relative;
@@ -34,14 +60,19 @@ body {
     display: flex;
     justify-content: center;
     width: 300px;
-    height: 150px;
+    height: 200px;
     border: 3px solid #503428;
     background-image: url("images/wood-pattern.png");
     background-color: #664234;
     z-index: 0;
     color: white;
+    flex-direction: column;
+    align-items: center;
 }
 
+#list-drawer{
+    padding-left: 30px;
+}
 /* General Pull Bar Styling */
 .pull {
     position: absolute;
@@ -204,6 +235,7 @@ body {
     width: 460px;
     height: 180px;
     margin-left: -230px;
+    margin-top: -150px;
 }
 
 #photo-drawer {
