@@ -13,11 +13,11 @@ body {
     width: 750px;
     height: 450px;
     border: 2px solid black;
-    background: #664234;
-    background-image: url("images/wood.png");
+    background-color: #664234;
+    background-image: url("images/tileable-wood-colored.png");
     border-radius: 20px;
     z-index: 1;
-    box-shadow: 10px 10px 10px black;
+    box-shadow: 0 0 20px 8px black;
     
 }
 
@@ -31,17 +31,115 @@ body {
 .drawer {
     position: absolute;
     box-sizing: border-box;
+    display: flex;
+    justify-content: center;
     width: 300px;
     height: 150px;
     border: 3px solid #503428;
     background-image: url("images/wood-pattern.png");
     background-color: #664234;
     z-index: 0;
-    display: flex;
-    justify-content: center;
     color: white;
 }
 
+/* General Pull Bar Styling */
+.pull {
+    position: absolute;
+    background:  linear-gradient(#edbb1a, #b9910e);
+    border-radius: 7px;
+}
+
+.pull::after,
+.pull::before {
+    content: ""; /* CSS does not draw without this: */
+    position: absolute;
+    background: content-box linear-gradient(#edbb1a, #b9910e);
+    
+}
+
+/* Top Bar */
+#pull-top {
+    width: 100px;
+    height: 20px;
+    top: -39px;
+    left: calc(50% - 50px);
+}
+
+#pull-top::after,
+#pull-top::before {
+    top: 100%;
+    width: 5px;
+    height: 16px;
+}
+#pull-top::after{
+    right: 20px;
+}
+#pull-top::before{
+    left: 20px;
+}
+
+/* Left Bar */
+#pull-left {
+    width: 20px;
+    height: 100px;
+    left: -39px;
+    top: calc(50% - 50px);
+}
+#pull-left::after,
+#pull-left::before {
+    left: 100%;
+    width: 16px;
+    height: 5px;
+}
+#pull-left::after{
+    top: 20px;
+}
+#pull-left::before{
+    bottom: 20px;
+}
+
+/* Pull Bar Bottom */
+#pull-bottom {
+    width: 100px;
+    height: 20px;
+    bottom: -39px;
+    left: calc(50% - 50px);
+}
+
+#pull-bottom::after,
+#pull-bottom::before {
+    bottom: 100%;
+    width: 5px;
+    height: 16px;
+}
+#pull-bottom::after{
+    right: 20px;
+}
+#pull-bottom::before{
+    left: 20px;
+}
+
+/* Pull Bar Right */
+#pull-right {
+    width: 20px;
+    height: 100px;
+    right: -39px;
+    top: calc(50% - 50px);
+}
+#pull-right::after,
+#pull-right::before {
+    right: 100%;
+    width: 16px;
+    height: 5px;
+}
+#pull-right::after{
+    top: 20px;
+}
+#pull-right::before{
+    bottom: 20px;
+}
+
+/* Magnifying glass */
 .magnifying-glass {
     position: absolute;
     top: -10px;
