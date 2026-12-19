@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background: #f58cbb;
+    background: #fad3e4;
     display: flex;
     justify-content: center;
     min-height: 100vh;
@@ -13,10 +13,12 @@ body {
     width: 750px;
     height: 450px;
     border: 2px solid black;
-    background: #eeeeee;
+    background: #664234;
+    background-image: url("images/wood.png");
     border-radius: 20px;
     z-index: 1;
     box-shadow: 10px 10px 10px black;
+    
 }
 
 
@@ -31,10 +33,13 @@ body {
     box-sizing: border-box;
     width: 300px;
     height: 150px;
-    border: 3px solid green;
-    border-radius: 20px;
-    background: #cccccc;
+    border: 3px solid #503428;
+    background-image: url("images/wood-pattern.png");
+    background-color: #664234;
     z-index: 0;
+    display: flex;
+    justify-content: center;
+    color: white;
 }
 
 .magnifying-glass {
