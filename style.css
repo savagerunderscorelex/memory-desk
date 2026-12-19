@@ -37,8 +37,8 @@ body {
 
 .magnifying-glass {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: -10px;
+    left: -10px;
     width: 100px;
     height: 100px;
     background-color: rgba(173, 216, 230, 0.35);
@@ -68,4 +68,38 @@ body {
     width: 80px;
     height: 80px;
     background-image: url("image.png");
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: background-size 0.3s;
+}
+
+.object.big {
+    background-size: 80px;
+}
+
+
+#website {
+    top: 40px;
+    left: 40px;
+}
+
+#photo {
+    top: 280px;
+    left: 40px;
+}
+
+#map {
+    top: 160px;
+    left: 310px;
+}
+
+#list {
+    top: 40px;
+    left: 560px;
+}
+
+#song {
+    top: 280px;
+    left: 560px;
 }
