@@ -2,6 +2,8 @@
 
 ## What is it?
 
+![Home Screen](home.png)
+
 This is a website of a desk with drawers that include little notes & photos of my sisters' and I's memories. The drawers are:
 
 - A drawer linked to a song my sisters and I like
