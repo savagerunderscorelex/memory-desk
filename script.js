@@ -2,7 +2,11 @@
 
 const glass = document.querySelector(".magnifying-glass");
 const objects = document.querySelectorAll(".object");
+const drawers = document.querySelectorAll(".drawer");
 const stage = document.querySelector(".stage");
+
+const openSound = new Audio("./audio/open.mp3");
+const closeSound = new Audio("./audio/close.mp3");
 
 
 // 2. remember where the glass is (x and y)
@@ -34,11 +38,18 @@ document.onkeydown = function (event) {
 
         for (const object of objects) {
             if (x === object.offsetLeft && y === object.offsetTop) {
+                let drawer = document.getElementById(object.id + "-drawer");
                 object.classList.add("big");
                 stage.classList.add("open-" + object.id);
+                drawer.addEventListener("transitionstart", () => {
+                    openSound.play();
+                });
 
-            } else {
+            } 
+            else {
+                let drawer = document.getElementById(object.id + "-drawer");
                 object.classList.remove("big");
+                
             }
         }
         
